@@ -1,0 +1,155 @@
+{
+  "metadata": {
+    "title": "PT Jaya Abadi - Premium Rice Husk Ash Manufacturer",
+    "description": "Leading manufacturer and exporter of high-quality Rice Husk Ash (RHA) for global industrial applications. High silica content, consistent quality."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "product": "Product",
+    "contact": "Contact"
+  },
+  "aboutPage": {
+    "title": "Building the Future with Sustainable Silica",
+    "heroSubtitle": "PT Jaya Abadi is Indonesia's premier supplier of high-grade Rice Husk Ash for the global construction and steel industry.",
+    "profile": {
+      "title": "Who We Are",
+      "text": "PT Jaya Abadi is a specialized exporter based in East Java, Indonesia. We are legally registered and dedicated to bridging the gap between local agricultural abundance and global industrial needs. Our strategic location near vast rice fields guarantees a stable, year-round supply of raw material."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "text": "To become the most reliable global partner in the sustainable biomaterial supply chain, driving green innovation in heavy industry."
+    },
+    "mission": {
+      "title": "Our Mission",
+      "points": [
+        "Maintain 90%+ Silica consistency in every shipment.",
+        "Empower local farmers through fair trade.",
+        "Deliver seamless logistics solutions for international buyers."
+      ]
+    },
+    "values": {
+      "title": "Core Values",
+      "integrity": {
+        "title": "Integrity",
+        "desc": "Honest specifications and transparent business practices."
+      },
+      "quality": {
+        "title": "Quality",
+        "desc": "Lab-tested consistency in every single batch."
+      },
+      "sustainability": {
+        "title": "Sustainability",
+        "desc": "Zero waste philosophy converting agricultural residue into value."
+      }
+    }
+  },
+  "contactPage": {
+    "title": "Contact Our Export Team",
+    "subtitle": "Ready to order or need a sample? Get in touch directly via WhatsApp or Email.",
+    "whatsapp": "Chat with Exporter (WhatsApp)",
+    "email": "Email Sales",
+    "addressTitle": "Factory & Office",
+    "hoursTitle": "Opening Hours",
+    "hours": "Mon-Fri: 08:00 - 17:00 (GMT+7)",
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "q1": "What is your Minimum Order Quantity (MOQ)?",
+      "a1": "1 x 20ft Container (approx 18-20 tons).",
+      "q2": "Do you provide samples?",
+      "a2": "Yes, 1kg sample available for lab testing (shipping cost by buyer).",
+      "q3": "What are your Incoterms?",
+      "a3": "FOB Surabaya and CIF major global ports."
+    }
+  },
+  "hero": {
+    "headline": "High-Grade Rice Husk Ash for Industrial Application",
+    "subheadline": "Consistent high-silica source from sustainable processing. Lab-tested quality, packed and ready for international shipment.",
+    "cta": "View Specification",
+    "ctaSecondary": "Contact Us"
+  },
+  "trust": {
+    "title": "From Local Trusted Supplier to Global Partner",
+    "description": "With years of experience in rice husk ash production, we have established ourselves as a reliable partner for industries requiring high-quality silica. Our commitment to consistency, sustainability, and customer satisfaction sets us apart.",
+    "stat1Label": "Years Experience",
+    "stat1Value": "10+",
+    "stat2Label": "Countries Served",
+    "stat2Value": "15+",
+    "stat3Label": "Tons Monthly",
+    "stat3Value": "500+"
+  },
+  "product": {
+    "title": "Our Premium Product",
+    "subtitle": "High Silica Rice Husk Ash",
+    "description": "Our RHA is processed using advanced combustion technology to achieve maximum silica purity while maintaining low carbon content.",
+    "spec1Label": "Silica Content",
+    "spec1Value": "> 90%",
+    "spec2Label": "Loss on Ignition",
+    "spec2Value": "< 5%",
+    "spec3Label": "Moisture",
+    "spec3Value": "< 3%",
+    "spec4Label": "Particle Size",
+    "spec4Value": "< 45 μm",
+    "cta": "Request Full Specification",
+    "page": {
+      "title": "Technical Specification",
+      "subtitle": "High-Purity Amorphous Silica for Concrete & Steel Applications",
+      "specs": {
+        "title": "Material Specification",
+        "silica": "Silica Content (SiO₂)",
+        "moisture": "Moisture Content",
+        "loi": "Loss on Ignition (LOI)",
+        "carbon": "Carbon Content",
+        "particle": "Particle Size",
+        "color": "Color",
+        "ph": "pH Value",
+        "grey": "Grey / Off-White",
+        "mesh": "< 45 microns (Mesh 325)"
+      },
+      "packaging": {
+        "title": "Packaging Options",
+        "jumbo": {
+          "title": "Jumbo Bag",
+          "desc": "600kg / 1 Ton",
+          "detail": "Heavy-duty FIBC bags with liner for bulk handling."
+        },
+        "small": {
+          "title": "Small Bag",
+          "desc": "25kg / 50kg",
+          "detail": "PP woven bags with inner liner for easy handling."
+        },
+        "bulk": {
+          "title": "Bulk / Custom",
+          "desc": "Container Liner",
+          "detail": "Direct container loading for maximum volume efficiency."
+        }
+      },
+      "download": "Download Technical Datasheet (PDF)",
+      "whatsapp": "Request Quote via WhatsApp",
+      "whyChooseUs": {
+        "title": "Why Choose Us?",
+        "reason1": "Consistent Quality Control (Lab Tested)",
+        "reason2": "Sustainable Sourcing",
+        "reason3": "Flexible Shipping Options"
+      }
+    }
+  },
+  "cta": {
+    "title": "Ready to Partner with Us?",
+    "description": "Get in touch with our team for pricing, specifications, and shipping details. We respond within 24 hours.",
+    "button": "Chat on WhatsApp"
+  },
+  "footer": {
+    "copyright": "© 2026 PT Jaya Abadi. All rights reserved.",
+    "tagline": "Premium Rice Husk Ash for Global Industry",
+    "quickLinks": "Quick Links",
+    "support": "Support & Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "help": "Help Center",
+    "contact": "Contact"
+  },
+  "whatsapp": {
+    "message": "Hello! I'm interested in your Rice Husk Ash products. Could you please provide more information about specifications and pricing?"
+  }
+}

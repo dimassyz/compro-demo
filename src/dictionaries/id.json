@@ -1,0 +1,155 @@
+{
+  "metadata": {
+    "title": "PT Jaya Abadi - Produsen Abu Sekam Padi Premium",
+    "description": "Produsen dan eksportir Abu Sekam Padi (RHA) berkualitas tinggi untuk aplikasi industri global. Kadar silika tinggi, kualitas konsisten."
+  },
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "product": "Produk",
+    "contact": "Kontak"
+  },
+  "aboutPage": {
+    "title": "Membangun Masa Depan dengan Silika Berkelanjutan",
+    "heroSubtitle": "PT Jaya Abadi adalah pemasok utama Abu Sekam Padi berkualitas tinggi dari Indonesia untuk industri konstruksi dan baja global.",
+    "profile": {
+      "title": "Siapa Kami",
+      "text": "PT Jaya Abadi adalah eksportir spesialis yang berbasis di Jawa Timur, Indonesia. Kami terdaftar secara resmi dan berdedikasi untuk menjembatani kesenjangan antara kelimpahan pertanian lokal dan kebutuhan industri global. Lokasi strategis kami di dekat persawahan luas menjamin pasokan bahan baku yang stabil sepanjang tahun."
+    },
+    "vision": {
+      "title": "Visi Kami",
+      "text": "Menjadi mitra global paling andalkan dalam rantai pasok biomaterial berkelanjutan, mendorong inovasi hijau dalam industri berat."
+    },
+    "mission": {
+      "title": "Misi Kami",
+      "points": [
+        "Menjaga konsistensi Silika 90%+ dalam setiap pengiriman.",
+        "Memberdayakan petani lokal melalui perdagangan yang adil.",
+        "Memberikan solusi logistik yang mulus bagi pembeli internasional."
+      ]
+    },
+    "values": {
+      "title": "Nilai Utama",
+      "integrity": {
+        "title": "Integritas",
+        "desc": "Spesifikasi jujur dan praktik bisnis yang transparan."
+      },
+      "quality": {
+        "title": "Kualitas",
+        "desc": "Konsistensi yang teruji laboratorium dalam setiap batch."
+      },
+      "sustainability": {
+        "title": "Keberlanjutan",
+        "desc": "Filosofi nol limbah mengubah residu pertanian menjadi nilai."
+      }
+    }
+  },
+  "contactPage": {
+    "title": "Hubungi Tim Ekspor Kami",
+    "subtitle": "Siap memesan atau butuh sampel? Hubungi kami langsung via WhatsApp atau Email.",
+    "whatsapp": "Chat dengan Tim Ekspor (WhatsApp)",
+    "email": "Email Penjualan",
+    "addressTitle": "Pabrik & Kantor",
+    "hoursTitle": "Jam Operasional",
+    "hours": "Sen-Jum: 08:00 - 17:00 (WIB / GMT+7)",
+    "faq": {
+      "title": "Pertanyaan Umum (FAQ)",
+      "q1": "Berapa Minimum Order Quantity (MOQ)?",
+      "a1": "1 x 20ft Container (sekitar 18-20 ton).",
+      "q2": "Apakah menyediakan sampel?",
+      "a2": "Ya, sampel 1kg tersedia untuk uji lab (ongkos kirim ditanggung pembeli).",
+      "q3": "Apa Incoterms yang digunakan?",
+      "a3": "FOB Surabaya dan CIF pelabuhan utama dunia."
+    }
+  },
+  "hero": {
+    "headline": "Abu Sekam Padi Grade Tinggi untuk Industri",
+    "subheadline": "Sumber silika tinggi yang konsisten dari pengolahan berkelanjutan. Kualitas teruji laboratorium, dikemas dan siap untuk pengiriman nasional dan internasional.",
+    "cta": "Lihat Spesifikasi",
+    "ctaSecondary": "Hubungi Kami"
+  },
+  "trust": {
+    "title": "Dari Pemasok Lokal Terpercaya Menjadi Mitra Global",
+    "description": "Dengan pengalaman bertahun-tahun dalam produksi abu sekam padi, kami telah memantapkan diri sebagai mitra yang dapat diandalkan untuk industri yang membutuhkan silika berkualitas tinggi. Komitmen kami terhadap konsistensi, keberlanjutan, dan kepuasan pelanggan membedakan kami.",
+    "stat1Label": "Tahun Pengalaman",
+    "stat1Value": "10+",
+    "stat2Label": "Negara Dilayani",
+    "stat2Value": "15+",
+    "stat3Label": "Ton per Bulan",
+    "stat3Value": "500+"
+  },
+  "product": {
+    "title": "Produk Premium Kami",
+    "subtitle": "Abu Sekam Padi Silika Tinggi",
+    "description": "RHA kami diproses menggunakan teknologi pembakaran canggih untuk mencapai kemurnian silika maksimal dengan tetap menjaga kadar karbon rendah.",
+    "spec1Label": "Kadar Silika",
+    "spec1Value": "> 90%",
+    "spec2Label": "Loss on Ignition",
+    "spec2Value": "< 5%",
+    "spec3Label": "Kelembaban",
+    "spec3Value": "< 3%",
+    "spec4Label": "Ukuran Partikel",
+    "spec4Value": "< 45 μm",
+    "cta": "Minta Spesifikasi Lengkap",
+    "page": {
+      "title": "Spesifikasi Teknis",
+      "subtitle": "Silika Amorf Murni Tinggi untuk Aplikasi Beton & Baja",
+      "specs": {
+        "title": "Spesifikasi Material",
+        "silica": "Kadar Silika (SiO₂)",
+        "moisture": "Kadar Air",
+        "loi": "Loss on Ignition (LOI)",
+        "carbon": "Kadar Karbon",
+        "particle": "Ukuran Partikel",
+        "color": "Warna",
+        "ph": "Nilai pH",
+        "grey": "Abu-abu / Putih Tulang",
+        "mesh": "< 45 mikron (Mesh 325)"
+      },
+      "packaging": {
+        "title": "Opsi Pengemasan",
+        "jumbo": {
+          "title": "Jumbo Bag",
+          "desc": "600kg / 1 Ton",
+          "detail": "Tas FIBC tugas berat dengan liner untuk penanganan curah."
+        },
+        "small": {
+          "title": "Karung Kecil",
+          "desc": "25kg / 50kg",
+          "detail": "Karung anyaman PP dengan liner dalam untuk penanganan mudah."
+        },
+        "bulk": {
+          "title": "Curah / Kustom",
+          "desc": "Container Liner",
+          "detail": "Pemuatan kontainer langsung untuk efisiensi volume maksimal."
+        }
+      },
+      "download": "Unduh Lembar Data Teknis (PDF)",
+      "whatsapp": "Minta Penawaran via WhatsApp",
+      "whyChooseUs": {
+        "title": "Mengapa Kami?",
+        "reason1": "Kontrol Kualitas Konsisten (Uji Lab)",
+        "reason2": "Sumber Berkelanjutan",
+        "reason3": "Opsi Pengiriman Fleksibel"
+      }
+    }
+  },
+  "cta": {
+    "title": "Siap Bermitra dengan Kami?",
+    "description": "Hubungi tim kami untuk harga, spesifikasi, dan detail pengiriman. Kami merespons dalam 24 jam.",
+    "button": "Chat di WhatsApp"
+  },
+  "footer": {
+    "copyright": "© 2026 PT Jaya Abadi. Hak cipta dilindungi.",
+    "tagline": "Abu Sekam Padi Premium untuk Industri Global",
+    "quickLinks": "Tautan Cepat",
+    "support": "Dukungan & Legal",
+    "privacy": "Kebijakan Privasi",
+    "terms": "Syarat & Ketentuan",
+    "help": "Pusat Bantuan",
+    "contact": "Kontak"
+  },
+  "whatsapp": {
+    "message": "Halo! Saya tertarik dengan produk Abu Sekam Padi Anda. Bisakah Anda memberikan informasi lebih lanjut tentang spesifikasi dan harga?"
+  }
+}
